@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salman | Cinematographer, Editor & AI Creative Engineer</title>
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Portfolio & Resume of Salman - Cinematographer, Video Editor, and AI Creative Specialist. Specializing in visual storytelling, media automation, and vibe coding in New Delhi.">
+    <meta name="keywords" content="Salman, Cinematographer, Video Editor, AI Video Generation, Automation, Vibe Coding, DaVinci Resolve, ComfyUI, New Delhi">
+    
+    <!-- Google Fonts: Syne (headings), Space Grotesk & Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decorative Elements -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <!-- Theme & Export Controls (Floating) -->
+    <div class="floating-controls no-print">
+        <button id="theme-toggle" class="control-btn" title="Toggle Light/Dark Mode" aria-label="Toggle Light/Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="print-resume" class="control-btn print-btn" title="Export to PDF" aria-label="Export to PDF">
+            <i class="fas fa-file-pdf"></i> <span>Export PDF</span>
+        </button>
+    </div>
+
+    <div class="app-container">
+        <!-- LEFT PANEL: Sticky Profile Info -->
+        <aside class="profile-sidebar">
+            <div class="profile-card">
+                <div class="avatar-container">
+                    <!-- Avatar image generated to match his creative filmmaker vibe -->
+                    <img src="profile_filmmaker.jpg" alt="Salman" class="profile-img">
+                    <div class="avatar-ring"></div>
+                </div>
+                
+                <h1 class="profile-name">SALMAN</h1>
+                <p class="profile-tagline">Cinematographer &bull; Editor &bull; AI Automator</p>
+
+                <div class="contact-info-list">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="label">Location</span>
+                            <span class="value">New Delhi, India</span>
+                        </div>
+                    </div>
+                    <a href="tel:+919625323730" class="contact-item link-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <span class="label">Phone</span>
+                            <span class="value">+91 9625323730</span>
+                        </div>
+                    </a>
+                    <a href="mailto:md87771@gmail.com" class="contact-item link-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="label">Email</span>
+                            <span class="value">md87771@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/im._n00b" target="_blank" rel="noopener noreferrer" class="contact-item link-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <span class="label">Social Media</span>
+                            <span class="value">im._n00b</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="sidebar-footer no-print">
+                    <p class="experience-badge"><i class="fas fa-history"></i> 7+ Years of Industry Experience</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- RIGHT PANEL: Scrolling Details -->
+        <main class="content-area">
+            <!-- Hero / Summary Section -->
+            <section class="intro-section card">
+                <h2 class="section-title">The Creative Paradigm</h2>
+                <p class="lead-text">
+                    I am a cinematographer and video editor who blends classic visual artistry with cutting-edge AI technologies. With over 7 years of hands-on experience behind the lens and in the editing booth, I transform everyday moments into cinematic masterpieces.
+                </p>
+                <p class="body-text">
+                    In the current creative landscape, I leverage <strong>AI Generation</strong>, <strong>Media Automation</strong>, and <strong>Vibe Coding</strong> to multiply production speeds, craft complex synth B-roll, and build custom automated post-production pipelines. Whether it's feature films, documentaries, commercial ads, or high-performance social content—I combine technical coding logic with raw cinematic intuition.
+                </p>
+            </section>
+
+            <!-- Vibe Coding & AI Automation Interactive Terminal -->
+            <section class="terminal-section card no-print">
+                <div class="section-header-row">
+                    <h2 class="section-title"><i class="fas fa-terminal"></i> Vibe Coding & AI Studio</h2>
+                    <span class="status-badge"><span class="pulse-dot"></span> Sandbox Ready</span>
+                </div>
+                <p class="section-desc">Experience how I automate video production workflows using AI scripts and vibe-coded utilities. Click a workflow to run a simulation.</p>
+                
+                <div class="terminal-container">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">salman@creative-studio:~</span>
+                        <i class="fas fa-cog spin-slow"></i>
+                    </div>
+                    <div class="terminal-body" id="terminal-body">
+                        <div class="terminal-line"><span class="prompt">$</span> echo "Initializing AI Creative Pipeline..."</div>
+                        <div class="terminal-line system">AI System v2.6.0 Online. Ready for instructions.</div>
+                        <div class="terminal-line"><span class="prompt">$</span> _</div>
+                    </div>
+                    <div class="terminal-actions">
+                        <button class="term-btn" onclick="runWorkflow('broll')">
+                            <i class="fas fa-magic"></i> Generate Synth B-Roll
+                        </button>
+                        <button class="term-btn" onclick="runWorkflow('autocut')">
+                            <i class="fas fa-cut"></i> Auto-Cut B-Roll (Python/FFmpeg)
+                        </button>
+                        <button class="term-btn" onclick="runWorkflow('agent')">
+                            <i class="fas fa-robot"></i> Deploy Social Cutdown Agent
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section class="experience-section card">
+                <h2 class="section-title"><i class="fas fa-briefcase"></i> Professional Journey</h2>
+                
+                <div class="timeline">
+                    <!-- Current Role -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header-block">
+                            <h3 class="role-title">AI Creative Specialist & Media Automator</h3>
+                            <span class="duration-badge">2025 - Present</span>
+                        </div>
+                        <h4 class="company-name">Independent Creative / Freelance</h4>
+                        <ul class="duties-list">
+                            <li>Design and deploy automated video rendering and editing pipelines using custom Python and FFmpeg scripts, achieving a 70% reduction in turnaround times.</li>
+                            <li>Orchestrate AI generative workflows (Midjourney, Stable Diffusion, ComfyUI, Runway Gen-3, ElevenLabs) to synthesize premium CGI, mockups, voiceovers, and complex B-roll.</li>
+                            <li>Utilize vibe coding methods (leveraging LLMs & Cursor) to rapidly build internal media management tools, automated file converters, and transcription engines.</li>
+                            <li>Direct high-concept hybrid projects blending real-world camera footage with generative AI graphics.</li>
+                        </ul>
+                    </div>
+
+                    <!-- PrashantAdvait Foundation -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header-block">
+                            <h3 class="role-title">Cinematographer, Video Editor & Audio Editor</h3>
+                            <span class="duration-badge">2024 - 2025</span>
+                        </div>
+                        <h4 class="company-name">PrashantAdvait Foundation</h4>
+                        <ul class="duties-list">
+                            <li>Managed multi-camera video shoots, studio lighting systems, and high-fidelity multi-mic audio setups.</li>
+                            <li>Edited and polished educational and narrative documentaries, aligning visual assets to complex philosophical and spiritual lectures.</li>
+                            <li>Synchronized and mixed multi-track audio projects, removing environmental noise and grading voices for premium broadcast standards.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Freelance -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header-block">
+                            <h3 class="role-title">Cinematographer, Editor & Ads Manager</h3>
+                            <span class="duration-badge">2020 - 2024</span>
+                        </div>
+                        <h4 class="company-name">Freelance Production</h4>
+                        <ul class="duties-list">
+                            <li>Produced high-quality commercial advertisements, corporate promotional videos, and music videos from concept scripting to camera work and final grading.</li>
+                            <li>Designed ad copy, visual assets, and high-performance landing pages for digital client campaigns.</li>
+                            <li>Ran Facebook & Instagram ad accounts, testing creatives and managing budget scales to drive high click-through rates and customer conversions.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Trincop India -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header-block">
+                            <h3 class="role-title">Digital Marketing Executive</h3>
+                            <span class="duration-badge">2021 - 2022</span>
+                        </div>
+                        <h4 class="company-name">Trincop India Pvt. Ltd.</h4>
+                        <ul class="duties-list">
+                            <li>Developed and implemented targeted SEO and keyword optimization strategies to drive search ranking growth.</li>
+                            <li>Coordinated digital outreach and social media marketing campaigns, tracking analytics and lead attribution data.</li>
+                        </ul>
+                    </div>
+
+                    <!-- A.V.J.M.S -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header-block">
+                            <h3 class="role-title">Computer Operator</h3>
+                            <span class="duration-badge">2019 - 2020</span>
+                        </div>
+                        <h4 class="company-name">A.V.J.M.S Institute Dwarka</h4>
+                        <ul class="duties-list">
+                            <li>Managed database entries, structured spreadsheets, and handled digital administrative operations.</li>
+                            <li>Built small Excel VBA automation scripts to streamline data entry workflows.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills & Capabilities Grid -->
+            <section class="skills-section card">
+                <h2 class="section-title"><i class="fas fa-bolt"></i> Core Expertise & Tech Stack</h2>
+                
+                <div class="skills-grid">
+                    <!-- Skill Column 1: Media Production -->
+                    <div class="skill-category-card">
+                        <h3><i class="fas fa-camera"></i> Film & Media Production</h3>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Cinematography & Directing</span>
+                                <span class="percentage">95%</span>
+                            </div>
+                            <div class="meter"><div class="fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Video Editing (Premiere, DaVinci Resolve)</span>
+                                <span class="percentage">90%</span>
+                            </div>
+                            <div class="meter"><div class="fill" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Audio Mastering & Noise Restoration</span>
+                                <span class="percentage">85%</span>
+                            </div>
+                            <div class="meter"><div class="fill" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Color Grading & Sound Design</span>
+                                <span class="percentage">88%</span>
+                            </div>
+                            <div class="meter"><div class="fill" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill Column 2: AI & Vibe Coding -->
+                    <div class="skill-category-card">
+                        <h3><i class="fas fa-brain"></i> AI Generation & Vibe Coding</h3>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>AI Media Synthesis (ComfyUI, Runway, Midjourney)</span>
+                                <span class="percentage">90%</span>
+                            </div>
+                            <div class="meter"><div class="fill highlight" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Vibe Coding (Cursor, LLM-driven Dev)</span>
+                                <span class="percentage">95%</span>
+                            </div>
+                            <div class="meter"><div class="fill highlight" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Media Pipeline Automation (Python, Scripting)</span>
+                                <span class="percentage">80%</span>
+                            </div>
+                            <div class="meter"><div class="fill highlight" style="width: 80%"></div></div>
+                        </div>
+                        <div class="skill-meter-group">
+                            <div class="skill-meta">
+                                <span>Prompt Engineering & Audio Generation</span>
+                                <span class="percentage">92%</span>
+                            </div>
+                            <div class="meter"><div class="fill highlight" style="width: 92%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="other-skills-chips no-print">
+                    <span class="chip">Visual Storytelling</span>
+                    <span class="chip">Observational Direction</span>
+                    <span class="chip">Studio & Field Lighting</span>
+                    <span class="chip">Meta Ads Manager</span>
+                    <span class="chip">SEO Optimization</span>
+                    <span class="chip">FFmpeg Scripting</span>
+                    <span class="chip">Rapid Prototyping</span>
+                    <span class="chip">Generative Fill Tech</span>
+                </div>
+            </section>
+
+            <!-- Creative Philosophy Quote -->
+            <section class="quote-section">
+                <blockquote>
+                    "Every pixel is an opportunity to hold attention. We aren't just capturing light anymore—we are programming experiences by joining the lens of a camera with the infinite canvas of artificial intelligence."
+                </blockquote>
+            </section>
+        </main>
+    </div>
+
+    <!-- Interactive script -->
+    <script src="app.js"></script>
+</body>
+</html>
